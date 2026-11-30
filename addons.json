@@ -13,6 +13,7 @@
     "https://raw.githubusercontent.com/ossia/cuda/refs/heads/main/addon.json",
     "https://raw.githubusercontent.com/ossia/cuda/refs/heads/main/tensorrt.json",
     "https://raw.githubusercontent.com/ossia/score-addon-orbbec/master/depth-camera.json",
+    "https://raw.githubusercontent.com/ClockworksTech/score-addon-clx/main/addon.json",
 
     "https://raw.githubusercontent.com/ossia/score-packages/master/Addons/wasm-remote.json",
 
