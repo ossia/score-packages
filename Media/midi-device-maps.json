@@ -1,0 +1,13 @@
+{
+    "name": "MIDI device maps",
+    "raw_name": "midi-device-maps",
+    "kind": "media",
+    "short": "Descriptions of 1261 MIDI controllers and instruments, for the MIDI Controller device.",
+    "long": "One .midimap.json per device, naming what each control is and the message it sends, so that the MIDI Controller device can build a tree of named controls instead of raw channels. Converted from Ardour, Mixxx, CSI, Cubase and MIDNAM sources, plus descriptions written from manufacturer documentation. Each document records its own provenance, authorship and licence.",
+    "key": "95ea46f3-73bd-4a3c-8bdb-8210207eab18",
+    "license": "GPL-2.0-or-later",
+    "size": "4.7M",
+    "version": 1,
+    "file": "https://github.com/ossia/midi-device-maps/releases/download/maps-2026-12-18/midi-device-maps-2026-12-18.zip",
+    "url": "https://github.com/ossia/midi-device-maps"
+}

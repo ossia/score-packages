@@ -17,6 +17,7 @@
     "https://raw.githubusercontent.com/ossia/score-packages/master/Addons/wasm-remote.json",
 
     "https://raw.githubusercontent.com/ossia/score-packages/master/Media/free-midi-chords.json",
+    "https://raw.githubusercontent.com/ossia/score-packages/master/Media/midi-device-maps.json",
     "https://raw.githubusercontent.com/ossia/score-packages/master/Media/dirt-samples.json",
     "https://raw.githubusercontent.com/ossia/score-packages/master/Media/drum-patterns.json",
     "https://raw.githubusercontent.com/ossia/score-packages/master/Media/drumkits.json",
